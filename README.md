@@ -52,7 +52,7 @@ These demos show the problem, results and runnable samples. The
 beta contains the methodology; it is not detailed here
 and will keep expanding.
 
-Interested in the beta? Open an issue in this repository.
+The beta: coming soon.
 
 ## License
 
