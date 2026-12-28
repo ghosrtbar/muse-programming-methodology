@@ -54,7 +54,7 @@ Estas demostraciones muestran el problema, los resultados y
 muestras ejecutables. La beta contiene la metodología; aquí no se detalla
 y seguirá expandiéndose.
 
-¿Interesa la beta? Abre un issue en este repositorio.
+La beta: próximamente.
 
 ## Licencia
 
