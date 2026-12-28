@@ -8,6 +8,12 @@ measurable results. The complete methodology is not included.
 
 ![Process overview](assets/process-overview.svg)
 
+## More than a skill: an ecosystem
+
+The methodology is several connected pieces, not one file. See
+[how the ecosystem is organized](ecosystem.md) — layers, what each
+part is for, and how the packages depend on each other.
+
 ## The problem
 
 AI-generated code usually works on the happy path and fails at the
