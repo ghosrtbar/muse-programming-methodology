@@ -8,10 +8,10 @@ measurable results. The beta is not included.
 
 ![Process overview](assets/process-overview.svg)
 
-## More than a skill: an ecosystem
+## More than a skill: a beta ecosystem
 
 The methodology is several connected pieces, not one file. See
-[how the ecosystem is organized](ecosystem.md) — layers, what each
+[how the beta ecosystem is organized](ecosystem.md) — layers, what each
 part is for, and how the packages depend on each other.
 
 ## The problem
