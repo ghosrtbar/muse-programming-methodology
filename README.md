@@ -4,7 +4,7 @@
 
 A working methodology for an AI agent that programs. This central
 repository gathers the three demonstration versions and their
-measurable results. The complete methodology is not included.
+measurable results. The beta is not included.
 
 ![Process overview](assets/process-overview.svg)
 
@@ -46,13 +46,13 @@ were already green, and the measured result was preserved.
 - Comparing results requires deterministic or comparable output.
 - It guarantees neither performance nor absence of failures.
 
-## Demo vs. complete version
+## Demo vs. beta
 
 These demos show the problem, results and runnable samples. The
-complete version contains the full methodology; it is not detailed
-here.
+beta contains the methodology; it is not detailed here
+and will keep expanding.
 
-Interested in the complete version? Open an issue in this repository.
+Interested in the beta? Open an issue in this repository.
 
 ## License
 
