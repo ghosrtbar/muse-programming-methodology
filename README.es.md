@@ -8,10 +8,10 @@ resultados medibles. La beta no está incluida.
 
 ![Resumen del proceso](assets/process-overview.svg)
 
-## Más que una skill: un ecosistema
+## Más que una skill: un ecosistema beta
 
 La metodología son varias piezas conectadas, no un solo archivo.
-Mira [cómo está organizado el ecosistema](ecosystem.es.md) — capas,
+Mira [cómo está organizado el ecosistema beta](ecosystem.es.md) — capas,
 para qué sirve cada parte y cómo dependen los paquetes entre sí.
 
 ## El problema
