@@ -61,8 +61,7 @@ Las tres demostraciones son la capa de evidencia, publicada:
 - [Python 3.13](https://github.com/ghosrtbar/muse-python-313-programming-methodology)
 - [Python 3.14](https://github.com/ghosrtbar/muse-python-314-programming-methodology)
 
-¿Interesa el ecosistema en beta? Abre un issue en este
-repositorio.
+El ecosistema en beta: próximamente.
 
 ## Licencia
 
