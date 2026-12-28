@@ -4,7 +4,7 @@
 
 Metodología de trabajo para un agente de IA que programa. Este
 repositorio central reúne las tres versiones de demostración y sus
-resultados medibles. La metodología completa no está incluida.
+resultados medibles. La beta no está incluida.
 
 ![Resumen del proceso](assets/process-overview.svg)
 
@@ -48,13 +48,13 @@ tests ya en verde, y el resultado medido se conservó.
 - Comparar resultados exige salida determinista o comparable.
 - No garantiza rendimiento ni ausencia de fallos.
 
-## Demostración frente a versión completa
+## Demostración frente a la beta
 
 Estas demostraciones muestran el problema, los resultados y
-muestras ejecutables. La versión completa contiene la metodología
-entera; aquí no se detalla.
+muestras ejecutables. La beta contiene la metodología; aquí no se detalla
+y seguirá expandiéndose.
 
-¿Interesa la versión completa? Abre un issue en este repositorio.
+¿Interesa la beta? Abre un issue en este repositorio.
 
 ## Licencia
 
