@@ -52,7 +52,7 @@ Two things cannot be packaged: the accumulated criterion from
 building and testing all of this, and the memory of what was tried,
 what failed and what was approved. A new agent with the packages
 starts from the method; it does not start from that experience.
-That difference is part of what the complete version is.
+That difference is part of what the beta is.
 
 ## See it working
 
@@ -62,7 +62,7 @@ The three demonstrations are the evidence layer, published:
 - [Python 3.13](https://github.com/ghosrtbar/muse-python-313-programming-methodology)
 - [Python 3.14](https://github.com/ghosrtbar/muse-python-314-programming-methodology)
 
-Interested in the complete ecosystem? Open an issue in this
+Interested in the beta ecosystem? Open an issue in this
 repository.
 
 ## License
