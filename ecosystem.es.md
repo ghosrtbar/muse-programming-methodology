@@ -1,8 +1,8 @@
-# El ecosistema — una muestra representativa
+# El ecosistema beta — una muestra representativa
 
 [English](ecosystem.md) · [Volver a la demostración](README.es.md)
 
-Esto no es una sola skill. Es un ecosistema pequeño: varias piezas
+Esto no es una sola skill. Es un ecosistema pequeño, actualmente en beta: varias piezas
 con trabajos distintos, conectadas para que cada una cubra un fallo
 que las demás no ven. Esta página muestra cómo está organizado y
 para qué sirve cada parte. No muestra cómo funciona cada parte por
