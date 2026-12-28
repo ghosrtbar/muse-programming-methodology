@@ -1,8 +1,8 @@
-# The ecosystem — a representative sample
+# The beta ecosystem — a representative sample
 
 [Español](ecosystem.es.md) · [Back to the demo](README.md)
 
-This is not a single skill. It is a small ecosystem: several pieces
+This is not a single skill. It is a small ecosystem, currently in beta: several pieces
 with distinct jobs, connected so that each one covers a failure the
 others cannot see. This page shows how it is organized and what
 each part is for. It does not show how each part works inside, and
