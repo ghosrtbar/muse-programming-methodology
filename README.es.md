@@ -8,6 +8,12 @@ resultados medibles. La metodología completa no está incluida.
 
 ![Resumen del proceso](assets/process-overview.svg)
 
+## Más que una skill: un ecosistema
+
+La metodología son varias piezas conectadas, no un solo archivo.
+Mira [cómo está organizado el ecosistema](ecosystem.es.md) — capas,
+para qué sirve cada parte y cómo dependen los paquetes entre sí.
+
 ## El problema
 
 El código generado por IA suele funcionar en el caso feliz y fallar
