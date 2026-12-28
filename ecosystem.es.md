@@ -51,7 +51,7 @@ Hay dos cosas que no se pueden empaquetar: el criterio acumulado
 construyendo y probando todo esto, y la memoria de lo intentado, lo
 que falló y lo aprobado. Un agente nuevo con los paquetes parte del
 método; no parte de esa experiencia. Esa diferencia es parte de lo
-que es la versión completa.
+que es la beta.
 
 ## Verlo funcionando
 
@@ -61,7 +61,7 @@ Las tres demostraciones son la capa de evidencia, publicada:
 - [Python 3.13](https://github.com/ghosrtbar/muse-python-313-programming-methodology)
 - [Python 3.14](https://github.com/ghosrtbar/muse-python-314-programming-methodology)
 
-¿Interesa el ecosistema completo? Abre un issue en este
+¿Interesa el ecosistema en beta? Abre un issue en este
 repositorio.
 
 ## Licencia
