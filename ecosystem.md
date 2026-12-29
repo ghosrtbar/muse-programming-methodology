@@ -46,6 +46,15 @@ separate downloads.
 - **Minimum installable unit** — base + one complement + the
   language toolchain, in an agent environment that can execute.
 
+## Organized by function and language
+
+Each language version separates three functions: the methodology
+explains, the process executes, and the criteria evaluate.
+Spanish and English each have their own self-contained package;
+neither depends on the other. Removing the methodology or the
+criteria still leaves a usable package; the process is the part
+that executes.
+
 ## What is not in any package
 
 Two things cannot be packaged: the accumulated criterion from
