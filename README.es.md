@@ -40,6 +40,14 @@ tests ya en verde, y el resultado medido se conservó.
 - Gestor de tareas Python: [English](reports/python-task-manager.md) · [Español](reports/python-task-manager.es.md)
 - Generador de sitios Python: [English](reports/python-static-site.md) · [Español](reports/python-static-site.es.md)
 
+## Probado por otro agente
+
+El proceso escrito también lo aplicó Claude, otro agente, a un
+programa nuevo: [pruebas de Claude](claude-tests/README.es.md) — un
+inspector de CSV con 11/11 pruebas, 1.000.000 de filas medidas, 4
+fallos reales hallados y corregidos, y sus limitaciones declaradas
+en el propio informe.
+
 ## Limitaciones, con honestidad
 
 - La revisión no sustituye fuzzing, revisión humana ni pruebas en
