@@ -45,6 +45,14 @@ eso viajan juntas en un paquete base y no como descargas separadas.
 - **Unidad mínima instalable** — base + un complemento + las
   herramientas del lenguaje, en un entorno de agente que ejecute.
 
+## Organizado por función e idioma
+
+Cada versión por lenguaje separa tres funciones: la metodología
+explica, el proceso ejecuta y los criterios evalúan. Español e
+inglés tienen cada uno su paquete autónomo; ninguno depende del
+otro. Quitar la metodología o los criterios deja un paquete
+usable; el proceso es la parte que se ejecuta.
+
 ## Lo que no va en ningún paquete
 
 Hay dos cosas que no se pueden empaquetar: el criterio acumulado
