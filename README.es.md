@@ -25,7 +25,7 @@ ninguna de las dos cosas.
 
 | Versión | Muestras | Resultado principal |
 |---|---|---|
-| [Rust](https://github.com/ghosrtbar/muse-rust-programming-methodology) | gestor de tareas, analizador de logs | 2 M de líneas en 0,35 s con 11 MiB; salida idéntica tras la revisión |
+| [Rust](https://github.com/ghosrtbar/muse-rust-programming-methodology) | gestor de tareas, analizador de logs, gestor de inventario | 2 M de líneas en 0,35 s con 11 MiB; en inventario la revisión halló 10 grupos de fallos reales en código con tests en verde, misma salida tras corregir |
 | [Python 3.13](https://github.com/ghosrtbar/muse-python-313-programming-methodology) | gestor de tareas, generador de sitios | 10.001 páginas en 6,14 s; 0 reconstruidas sin cambios |
 | [Python 3.14](https://github.com/ghosrtbar/muse-python-314-programming-methodology) | gestor de tareas, generador de sitios | misma salida que 3.13, verificada en ambas |
 
@@ -36,6 +36,7 @@ tests ya en verde, y el resultado medido se conservó.
 
 - Gestor de tareas Rust: [English](reports/rust-task-manager.md) · [Español](reports/rust-task-manager.es.md)
 - Analizador de logs Rust: [English](reports/rust-log-analyzer.md) · [Español](reports/rust-log-analyzer.es.md)
+- Gestor de inventario Rust: [English](reports/rust-inventory-manager.md) · [Español](reports/rust-inventory-manager.es.md)
 - Gestor de tareas Python: [English](reports/python-task-manager.md) · [Español](reports/python-task-manager.es.md)
 - Generador de sitios Python: [English](reports/python-static-site.md) · [Español](reports/python-static-site.es.md)
 
@@ -51,8 +52,7 @@ tests ya en verde, y el resultado medido se conservó.
 ## Demostración frente a la beta
 
 Estas demostraciones muestran el problema, los resultados y
-muestras ejecutables. La beta contiene la metodología; aquí no se detalla
-y seguirá expandiéndose.
+muestras ejecutables. La beta contiene la metodología. Está organizada por función —la metodología explica, el proceso ejecuta, los criterios evalúan— con paquetes separados y autónomos por idioma. No se detalla aquí y seguirá expandiéndose.
 
 La beta: próximamente.
 
