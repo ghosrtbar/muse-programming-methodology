@@ -24,7 +24,7 @@ that was already approved. Green tests prevent neither failure.
 
 | Version | Samples | Headline result |
 |---|---|---|
-| [Rust](https://github.com/ghosrtbar/muse-rust-programming-methodology) | task manager, log analyzer | 2M log lines in 0.35 s using 11 MiB; identical output after review |
+| [Rust](https://github.com/ghosrtbar/muse-rust-programming-methodology) | task manager, log analyzer, inventory manager | 2M log lines in 0.35 s using 11 MiB; inventory review found 10 groups of real failures in green-tested code, same demo output after fixes |
 | [Python 3.13](https://github.com/ghosrtbar/muse-python-313-programming-methodology) | task manager, static site generator | 10,001 pages in 6.14 s; 0 rebuilt with no changes |
 | [Python 3.14](https://github.com/ghosrtbar/muse-python-314-programming-methodology) | task manager, static site generator | same demo output as 3.13, verified on both |
 
@@ -35,6 +35,7 @@ were already green, and the measured result was preserved.
 
 - Rust task manager: [English](reports/rust-task-manager.md) · [Español](reports/rust-task-manager.es.md)
 - Rust log analyzer: [English](reports/rust-log-analyzer.md) · [Español](reports/rust-log-analyzer.es.md)
+- Rust inventory manager: [English](reports/rust-inventory-manager.md) · [Español](reports/rust-inventory-manager.es.md)
 - Python task manager: [English](reports/python-task-manager.md) · [Español](reports/python-task-manager.es.md)
 - Python static site generator: [English](reports/python-static-site.md) · [Español](reports/python-static-site.es.md)
 
@@ -49,8 +50,7 @@ were already green, and the measured result was preserved.
 ## Demo vs. beta
 
 These demos show the problem, results and runnable samples. The
-beta contains the methodology; it is not detailed here
-and will keep expanding.
+beta contains the methodology. It is organized by function — methodology explains, process executes, criteria evaluate — with separate, self-contained packages per language. It is not detailed here and will keep expanding.
 
 The beta: coming soon.
 
