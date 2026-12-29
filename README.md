@@ -39,6 +39,14 @@ were already green, and the measured result was preserved.
 - Python task manager: [English](reports/python-task-manager.md) · [Español](reports/python-task-manager.es.md)
 - Python static site generator: [English](reports/python-static-site.md) · [Español](reports/python-static-site.es.md)
 
+## Tested by another agent
+
+The written process was also applied by Claude, a different agent,
+to a new program: [tests by Claude](claude-tests/README.md) — a CSV
+inspector with 11/11 tests, 1,000,000 rows measured, 4 real
+failures found and fixed, and its limitations declared in the
+report itself.
+
 ## Limitations, honestly
 
 - Review does not replace fuzzing, human review or testing in the
