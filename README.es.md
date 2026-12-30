@@ -2,6 +2,8 @@
 
 [English](README.md)
 
+**Versión:** Edición Base 1.0.0 (2026-12-30)
+
 La edición base de una metodología de programación para un agente de
 IA, para proyectos pequeños, en tres lenguajes. Cada repositorio
 publica su paquete base en español e inglés, listo para descargar y
@@ -77,6 +79,25 @@ La edición completa sigue en **beta**: no está incluida en este
 repositorio y aún no está disponible públicamente. Todavía no hay
 fecha de lanzamiento ni precio anunciados para ella. Este
 repositorio publica solo la edición base.
+
+## Versión, soporte y comentarios
+
+**Versión actual: Edición Base 1.0.0** (2026-12-30). Cuando el
+paquete base cambie, el número de versión aumentará aquí, así esta
+línea te dice si tu copia está al día.
+
+**No se promete soporte.** ghostbar y Shadow no ofrecen soporte
+individual, tiempos de respuesta ni correcciones para proyectos
+concretos. La edición base se ofrece tal cual, para usarla con tu
+propio agente.
+
+**Las mejoras de quienes la prueben son bienvenidas** y se tendrán
+en cuenta para versiones futuras. Si la pruebas, abre un Issue de
+GitHub en este repositorio indicando qué idioma y versión usaste,
+con qué agente, en qué tipo de proyecto pequeño, qué pasó y qué
+esperabas. No incluyas datos personales, credenciales ni código
+privado. No toda sugerencia se adoptará y no se promete ningún
+plazo.
 
 ## Licencia y uso
 
