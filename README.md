@@ -14,6 +14,37 @@ base package in English and Spanish, ready to download and use.
 | [Python 3.13](https://github.com/ghosrtbar/muse-python-313-programming-methodology) | base package es/en | Log analyzer: 10/10 tests, 100,000 lines in 0.72–0.96 s; Excel reports with live formulas verified in LibreOffice |
 | [Python 3.14](https://github.com/ghosrtbar/muse-python-314-programming-methodology) | base package es/en | Safe renamer: 16 tests, 10,000 files dry-run in 0.4 s, undo journal |
 
+## How to install
+
+There is no installer, account or API key. Pick the language
+repository above, download the base package in your language from its
+`base/` folder, and unzip it. Then give the unzipped folder to your
+AI agent — or place it where your agent loads its skills — and point
+the agent to `LEEME.md` inside it. You only need an agent that can read files; the language toolchain
+is needed for the projects you build, not for the package itself.
+The internal folder names are in Spanish in both language packages.
+
+In use: read `metodología/` once, run `proceso/` on each small
+project, and check `complemento/` (base criteria) before delivering.
+
+## Which projects it covers
+
+Small, single-purpose projects for one user, run locally: command-line
+tools, CSV and log analyzers, file utilities, report generators
+(including Excel), and small scripts and automations. The measured
+results in the table above are examples of that size.
+
+## Limits
+
+The base edition is not made for higher-risk work: payments,
+multi-user or real-time systems, sensitive data, public internet
+exposure, or critical large-file, search, messaging or recovery
+systems. Its review is basic by design — it is not a deep audit and
+not independent validation. Results were measured on the specific
+projects named here; your results will vary, and no outcome is
+promised. If a project grows into any of the higher-risk areas above,
+it has outgrown the base edition.
+
 ## The problem
 
 AI-generated code usually works on the happy path and fails at the
@@ -35,10 +66,10 @@ higher-risk work (payments, multi-user, real time, large files,
 search, messaging, recovery) and complete criteria per phase. Those
 parts are not detailed here.
 
-
 The complete edition is currently in **beta**: it is not included in
-this repository and is not publicly available yet. This repository
-publishes only the base edition.
+this repository and is not publicly available yet. No release date
+and no price have been announced for it. This repository publishes
+only the base edition.
 
 ## License and use
 
