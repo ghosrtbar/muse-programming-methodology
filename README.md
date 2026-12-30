@@ -2,6 +2,8 @@
 
 [Español](README.es.md)
 
+**Version:** Base Edition 1.0.0 (2026-12-30)
+
 The base edition of a working programming methodology for an AI agent,
 for small projects, in three languages. Each repository publishes its
 base package in English and Spanish, ready to download and use.
@@ -70,6 +72,24 @@ The complete edition is currently in **beta**: it is not included in
 this repository and is not publicly available yet. No release date
 and no price have been announced for it. This repository publishes
 only the base edition.
+
+## Version, support and feedback
+
+**Current version: Base Edition 1.0.0** (2026-12-30). When the base
+package changes, the version number increases here, so this line
+tells you whether your copy is current.
+
+**No support is promised.** ghostbar and Shadow do not offer
+individual support, response times, or fixes for specific projects.
+The base edition is provided as is, for you to use with your own
+agent.
+
+**Improvements from people who try it are welcome** and will be
+considered for future versions. If you test it, open a GitHub Issue
+in this repository saying which language and version you used, which
+agent, what kind of small project, what happened and what you
+expected. Do not include personal data, credentials or private code.
+Not every suggestion will be adopted, and no timeline is promised.
 
 ## License and use
 
